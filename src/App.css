@@ -18,10 +18,26 @@
 }
 
 .todo-title {
-  margin: 0 0 1.25rem;
+  margin: 0 0 1rem;
   font-size: 1.5rem;
   font-weight: 600;
   letter-spacing: -0.02em;
+}
+
+.todo-test {
+  margin: 0 0 1.25rem;
+  padding: 0.45rem 0.85rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #1e3a8a;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.todo-test:hover {
+  background: #dbeafe;
 }
 
 .todo-form {
