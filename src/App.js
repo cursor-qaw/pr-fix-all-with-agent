@@ -76,6 +76,14 @@ function App() {
             ))}
           </ul>
         )}
+
+        <button
+          type="button"
+          className="todo-add test-button"
+          onClick={() => console.log("We're not in Kansas anymore")}
+        >
+          Test
+        </button>
       </main>
     </div>
   );
