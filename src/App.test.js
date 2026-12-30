@@ -15,3 +15,15 @@ test('adds a task and shows it in the list', async () => {
 
   expect(screen.getByText('Buy milk')).toBeInTheDocument();
 });
+
+test('logs a message when the test button is clicked', async () => {
+  const logSpy = jest.spyOn(console, 'log').mockImplementation(() => {});
+  render(<App />);
+
+  expect(logSpy).not.toHaveBeenCalled();
+  await userEvent.click(screen.getByRole('button', { name: /^test$/i }));
+
+  expect(logSpy).toHaveBeenCalledTimes(1);
+  expect(logSpy).toHaveBeenCalledWith("We're not in Kansas anymore");
+  logSpy.mockRestore();
+});
