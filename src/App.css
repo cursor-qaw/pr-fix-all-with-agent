@@ -131,3 +131,18 @@
   white-space: nowrap;
   border: 0;
 }
+
+.test-button {
+  margin-top: 1.25rem;
+  padding: 0.5rem 1rem;
+  font-size: 0.95rem;
+  color: #1a1a1a;
+  background: #f8fafc;
+  border: 1px solid #d0d4dc;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.test-button:hover {
+  background: #eef0f4;
+}
