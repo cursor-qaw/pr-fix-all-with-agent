@@ -24,6 +24,22 @@
   letter-spacing: -0.02em;
 }
 
+.test-button {
+  margin: 0 0 1.25rem;
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #1e3a5f;
+  background: #e8eef7;
+  border: 1px solid #c5d4e8;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.test-button:hover {
+  background: #dce6f3;
+}
+
 .todo-form {
   display: flex;
   gap: 0.5rem;
